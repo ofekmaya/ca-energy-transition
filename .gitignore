@@ -1,0 +1,30 @@
+# Local data directories (keep folder structure via .gitkeep only)
+data/raw/**
+data/staging/**
+data/marts/**
+!data/raw/**/
+!data/staging/**/
+!data/marts/**/
+!data/raw/**/.gitkeep
+!data/staging/**/.gitkeep
+!data/marts/**/.gitkeep
+
+# Data and database files anywhere in the repo
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.parquet
+*.pdf
+*.duckdb
+*.db
+
+# Python artifacts
+__pycache__/
+.venv/
+*.pyc
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

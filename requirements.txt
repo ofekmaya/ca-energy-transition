@@ -1,0 +1,8 @@
+duckdb
+pandas
+pyarrow
+openpyxl
+requests
+beautifulsoup4
+pypdf
+geopandas
