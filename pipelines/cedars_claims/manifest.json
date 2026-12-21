@@ -1,0 +1,74 @@
+{
+  "source_page": "https://cedars.cpuc.ca.gov/reports/portfolio-metrics/",
+  "record_level_page": "https://cedars.cpuc.ca.gov/reports/record-level/all/",
+  "description": "CPUC CEDARS all-Program-Administrator record-level confirmed claims downloads (2016-present).",
+  "manual_download_note": "If automated downloads are blocked or unavailable, download each year's ZIP from record_level_page and place it in data/raw/cedars_claims/{year}/. fetch.py will skip any year folder that already contains a non-empty ZIP or CSV file.",
+  "files": [
+    {
+      "year": 2016,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2016/claims/",
+      "filename": "all_pas_confirmed_claims_records_2016.zip",
+      "approx_size_mb": 359
+    },
+    {
+      "year": 2017,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2017/claims/",
+      "filename": "all_pas_confirmed_claims_records_2017.zip",
+      "approx_size_mb": 416
+    },
+    {
+      "year": 2018,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2018/claims/",
+      "filename": "all_pas_confirmed_claims_records_2018.zip",
+      "approx_size_mb": 287
+    },
+    {
+      "year": 2019,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2019/claims/",
+      "filename": "all_pas_confirmed_claims_records_2019.zip",
+      "approx_size_mb": 271
+    },
+    {
+      "year": 2020,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2020/claims/",
+      "filename": "all_pas_confirmed_claims_records_2020.zip",
+      "approx_size_mb": 99
+    },
+    {
+      "year": 2021,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2021/claims/",
+      "filename": "all_pas_confirmed_claims_records_2021.zip",
+      "approx_size_mb": 105
+    },
+    {
+      "year": 2022,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2022/claims/",
+      "filename": "all_pas_confirmed_claims_records_2022.zip",
+      "approx_size_mb": 86
+    },
+    {
+      "year": 2023,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2023/claims/",
+      "filename": "all_pas_confirmed_claims_records_2023.zip",
+      "approx_size_mb": 201
+    },
+    {
+      "year": 2024,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2024/claims/",
+      "filename": "all_pas_confirmed_claims_records_2024.zip",
+      "approx_size_mb": 162
+    },
+    {
+      "year": 2025,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2025/claims/",
+      "filename": "all_pas_confirmed_claims_records_2025.zip",
+      "approx_size_mb": 171
+    },
+    {
+      "year": 2026,
+      "url": "https://cedars.cpuc.ca.gov/reports/download-record-level-report/all_pas/2026/claims/",
+      "filename": "all_pas_confirmed_claims_records_2026.zip",
+      "approx_size_mb": 90
+    }
+  ]
+}
